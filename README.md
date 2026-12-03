@@ -138,10 +138,12 @@ A curated list of the best open-source autonomous sensor & ISR (Intelligence, Su
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global Intelligence, Surveillance, and Reconnaissance (ISR) market is estimated at **$26.9B–$57.7B** in 2025–2026 (with the airborne and autonomous ISR sub-segment accounting for ~$16.4B–$34.8B). The sector is **concentrated** at the top tier—dominated by major defense primes and a few well-funded defense-tech platforms—while remaining **moderately fragmented** in specialized AI analytics, COTS sensors, and tactical edge software.
 
-* [Palantir Automatic Sensor Tasking (MetaConstellation & Gotham/AIP)](https://palantir.com) - Enterprise defense and intelligence platform orchestrating autonomous cross-cueing and tasking across commercial and government satellites, drones, and edge sensors with AI object detection.
-
-* [Anduril Lattice OS](https://anduril.com) - AI-powered autonomous Command & Control (C2) operating system fusing multi-domain sensor data (radar, EO/IR, RF, sonar) to task unmanned autonomous assets at the tactical edge.
-
-* [Shield AI Hivemind](https://shield.ai) - AI pilot and enterprise autonomy stack enabling aircraft, drones, and swarms to execute dynamic ISR and tactical missions without GPS, communications, or human operators.
+| Platform | Description | Starting Tier Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Palantir Automatic Sensor Tasking (MetaConstellation & Gotham/AIP)](https://palantir.com) | Enterprise defense and intelligence platform orchestrating autonomous cross-cueing and tasking across commercial and government satellites, drones, and edge sensors with AI object detection. | Enterprise contracts (US commercial avg. ~$5.7M/yr; no public self-serve tier) | No self-serve free tier; 1-to-5-day AIP Bootcamp PoC workshop using client data | ~$410B–$420B market cap (~$4.5B 2025 rev; ~$7.6B–$8.15B 2026E rev) |
+| [Anduril Lattice OS](https://anduril.com) | AI-powered autonomous Command & Control (C2) operating system fusing multi-domain sensor data (radar, EO/IR, RF, sonar) to task unmanned autonomous assets at the tactical edge. | Defense/government contracts (e.g., multi-million task orders starting ~$163M base) | No self-serve free tier or public trial; gated behind defense procurement & pilot programs | $61B Series H valuation ($90B–$100B secondary; ~$2.2B 2025 rev) |
+| [Shield AI Hivemind](https://shield.ai) | AI pilot and enterprise autonomy stack enabling aircraft, drones, and swarms to execute dynamic ISR and tactical missions without GPS, communications, or human operators. | Enterprise OEM licensing & OTA defense contracts (multi-million dollar programs) | No self-serve free tier or public trial; gated behind defense/OEM evaluation agreements | $12.7B Series G valuation (~$300M 2025 rev; $540M+ 2026E rev) |
